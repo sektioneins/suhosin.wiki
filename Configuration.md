@@ -1,3 +1,5 @@
+# Suhosin (for PHP 5) Configuration
+
 Suhosin.'s features are all configured through the php.ini configuration
 file. Here you can find descriptions of all supported options.
 
